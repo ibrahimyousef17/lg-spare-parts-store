@@ -1,0 +1,34 @@
+﻿# Private configuration
+/config.php
+/mail.local.php
+/config/config.php
+/config/mail.local.php
+.env
+.env.*
+
+# Logs
+*.log
+
+# Backups and temporary files
+/backups/
+/**/backups/
+*.backup*
+*.bak*
+*.tmp
+
+# Private customer data and payment/refund evidence
+/storage/*
+!/storage/.htaccess
+
+# Legacy and internal documentation
+/README.txt
+/RETURNS-README.txt
+/project-structure.txt
+
+# Database dump - review before publishing
+/senior_lg.sql
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
